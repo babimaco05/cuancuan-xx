@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jamal Musiala — Biodata & Karier</title>
+  <meta name="description" content="Biodata lengkap, prestasi, dan perjalanan karier Jamal Musiala, gelandang serang Bayern Munich dan tim nasional Jerman." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0d0d2b; /* Latar belakang biru malam */
+      --bg-secondary: #1c1c3e; /* Biru lebih terang untuk kontras */
+      --text-primary: #e6e6fa; /* Teks lavender pucat */
+      --text-muted: #b0b0cc; /* Teks abu-abu kebiruan */
+      --accent: #7b68ee; /* Ungu cerah sebagai aksen */
+      --highlight: #9370db; /* Ungu lebih terang untuk sorotan */
+      --border: #4b4b6b; /* Perbatasan abu-abu ungu */
+      --success: #20b2aa; /* Teal untuk keberhasilan */
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Montserrat', sans-serif; background-color: var(--bg-primary); color: var(--text-primary); line-height: 1.6; }
+    .container { max-width: 1300px; margin: 0 auto; padding: 0 25px; }
+    header { background: var(--bg-secondary); position: fixed; top: 0; width: 100%; z-index: 1000; box-shadow: 0 3px 8px rgba(0,0,0,0.3); }
+    .header-inner { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+    .logo { font-size: 2.3rem; font-weight: 800; color: var(--accent); letter-spacing: 1px; }
+    nav ul { display: flex; list-style: none; }
+    nav li { margin-left: 25px; }
+    nav a { color: var(--text-primary); text-decoration: none; font-weight: 600; transition: color 0.3s ease, transform 0.3s ease; }
+    nav a:hover { color: var(--highlight); transform: translateY(-3px); }
+    .hero-section { padding: 110px 0 60px; background: linear-gradient(45deg, var(--bg-secondary), var(--bg-primary)); border-bottom: 5px solid var(--accent); }
+    .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 35px; align-items: center; }
+    .hero-details h1 { font-size: 3rem; font-weight: 800; margin-bottom: 15px; letter-spacing: 1.2px; }
+    .hero-details p { font-size: 1.15rem; color: var(--text-muted); margin-bottom: 20px; }
+    .hero-image { border-radius: 15px; overflow: hidden; box-shadow: 0 8px 25px rgba(0,0,0,0.4); width: 85%; margin: 0 auto; }
+    .hero-image img { width: 100%; height: auto; transition: transform 0.5s ease; }
+    .hero-image:hover img { transform: scale(1.1); }
+    .label { background: var(--success); color: var(--bg-primary); padding: 8px 16px; border-radius: 18px; font-size: 1rem; font-weight: 600; display: inline-block; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 25px; }
+    .stat { background: var(--bg-secondary); padding: 18px; border-radius: 10px; text-align: center; border: 1px solid var(--border); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .stat:hover { transform: scale(1.06); box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    .stat .num { font-size: 2rem; font-weight: 800; color: var(--accent); }
+    .stat .txt { font-size: 0.95rem; color: var(--text-muted); }
+    section { padding: 60px 0; }
+    .section-head { font-size: 2.4rem; font-weight: 600; margin-bottom: 30px; text-align: center; position: relative; }
+    .section-head::after { content: ''; width: 75px; height: 5px; background: var(--accent); position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); }
+    .details-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .detail { background: var(--bg-secondary); padding: 18px; border-radius: 10px; border: 1px solid var(--border); transition: transform 0.3s ease; }
+    .detail:hover { transform: scale(1.04); }
+    .detail .key { font-size: 0.9rem; color: var(--text-muted); text-transform: uppercase; }
+    .detail .val { font-size: 1.25rem; font-weight: 600; }
+    .awards { display: flex; flex-direction: column; gap: 18px; }
+    .award { display: flex; align-items: center; background: var(--bg-secondary); padding: 15px; border-radius: 10px; border: 1px solid var(--border); transition: transform 0.3s ease; }
+    .award:hover { transform: translateY(-5px); }
+    .award .yr { background: var(--highlight); color: var(--bg-primary); padding: 8px 14px; border-radius: 15px; margin-right: 14px; font-weight: 600; }
+    .award .det { font-weight: 600; }
+    .journey { position: relative; max-width: 850px; margin: 0 auto; }
+    .journey-step { display: flex; align-items: flex-start; margin-bottom: 30px; position: relative; }
+    .journey-step::before { content: ''; position: absolute; left: 14px; top: 40px; bottom: -35px; width: 4px; background: var(--accent); }
+    .journey-step:last-child::before { display: none; }
+    .journey-icon { background: var(--accent); color: var(--bg-primary); width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; margin-right: 18px; }
+    .journey-info { background: var(--bg-secondary); padding: 15px; border-radius: 10px; flex: 1; border: 1px solid var(--border); }
+    .journey-info h3 { font-size: 1.25rem; margin-bottom: 10px; }
+    .links { list-style: none; padding: 0; }
+    .links li { margin-bottom: 10px; }
+    .links a { color: var(--accent); text-decoration: none; font-weight: 500; transition: color 0.3s ease; }
+    .links a:hover { color: var(--highlight); }
+    footer { text-align: center; padding: 20px 0; color: var(--text-muted); font-size: 0.9rem; border-top: 1px solid var(--border); }
+    @media (max-width: 768px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .details-grid, .stats { grid-template-columns: repeat(2, 1fr); }
+      .stat { border-radius: 8px; }
+      .hero-image { width: 100%; }
+      .hero-details h1 { font-size: 2.5rem; }
+      .section-head { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="logo">Profil Atlet</div>
+      <nav>
+        <ul>
+          <li><a href="#details">Detail Dasar</a></li>
+          <li><a href="#awards">Prestasi</a></li>
+          <li><a href="#journey">Perjalanan Karier</a></li>
+          <li><a href="#links">Sumber</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-details">
+        <span class="label">Gelandang Serang • Jerman</span>
+        <h1>Jamal Musiala</h1>
+        <p>Pemain sepak bola profesional, bermain sebagai gelandang serang untuk Bayern Munich dan tim nasional Jerman. Dikenal dengan teknik luar biasa, visi bermain, dan kreativitas di lapangan.</p>
+        <div class="stats">
+          <div class="stat"><div class="num">30+</div><div class="txt">Caps Jerman</div></div>
+          <div class="stat"><div class="num">3</div><div class="txt">Gol Jerman</div></div>
+          <div class="stat"><div class="num">2020</div><div class="txt">Debut Pro</div></div>
+          <div class="stat"><div class="num">2020</div><div class="txt">Bergabung Bayern</div></div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img alt="Jamal Musiala" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Jamal_Musiala_2022.jpg/800px-Jamal_Musiala_2022.jpg" />
+      </div>
+    </div>
+  </section>
+  <section id="details">
+    <div class="container">
+      <h2 class="section-head">Detail Dasar</h2>
+      <div class="details-grid">
+        <div class="detail"><span class="key">Nama Lengkap</span><div class="val">Jamal Musiala</div></div>
+        <div class="detail"><span class="key">Lahir</span><div class="val">26 Februari 2003 — Stuttgart, Jerman</div></div>
+        <div class="detail"><span class="key">Kaki Dominan</span><div class="val">Kanan</div></div>
+        <div class="detail"><span class="key">Klub Saat Ini</span><div class="val">Bayern Munich</div></div>
+        <div class="detail"><span class="key">Posisi</span><div class="val">Gelandang Serang / Sayap</div></div>
+        <div class="detail"><span class="key">Tinggi</span><div class="val">1.84 m</div></div>
+      </div>
+    </div>
+  </section>
+  <section id="awards">
+    <div class="container">
+      <h2 class="section-head">Prestasi Utama</h2>
+      <div class="awards">
+        <div class="award"><span class="yr">2020</span><div class="det"><strong>Bundesliga Champion</strong> dengan Bayern Munich</div></div>
+        <div class="award"><span class="yr">2020</span><div class="det"><strong>UEFA Champions League Winner</strong> dengan Bayern Munich</div></div>
+        <div class="award"><span class="yr">2021</span><div class="det"><strong>FIFA Club World Cup Winner</strong> dengan Bayern Munich</div></div>
+        <div class="award"><span class="yr">2022</span><div class="det"><strong>Bundesliga Champion</strong> dengan Bayern Munich</div></div>
+        <div class="award"><span class="yr">2023</span><div class="det"><strong>Bundesliga Champion</strong> dengan Bayern Munich</div></div>
+      </div>
+    </div>
+  </section>
+  <section id="journey">
+    <div class="container">
+      <h2 class="section-head">Perjalanan Karier</h2>
+      <div class="journey">
+        <div class="journey-step">
+          <div class="journey-icon">1</div>
+          <div class="journey-info">
+            <h3>Awal Karier</h3>
+            <p>Memulai di akademi Chelsea sebelum pindah ke akademi Bayern Munich pada 2019, menunjukkan bakat luar biasa sejak usia muda.</p>
+          </div>
+        </div>
+        <div class="journey-step">
+          <div class="journey-icon">2</div>
+          <div class="journey-info">
+            <h3>Debut Profesional</h3>
+            <p>Debut untuk Bayern Munich pada Juni 2020, menjadi pemain termuda Bayern di Bundesliga pada usia 17 tahun.</p>
+          </div>
+        </div>
+        <div class="journey-step">
+          <div class="journey-icon">3</div>
+          <div class="journey-info">
+            <h3>Tim Nasional Jerman</h3>
+            <p>Memilih mewakili Jerman meskipun sempat bermain untuk tim muda Inggris, debut senior pada 2021 dan menjadi pemain kunci.</p>
+          </div>
+        </div>
+        <div class="journey-step">
+          <div class="journey-icon">4</div>
+          <div class="journey-info">
+            <h3>Saat Ini</h3>
+            <p>Menjadi salah satu gelandang serang terbaik dunia di Bayern Munich, dikenal sebagai talenta muda berpotensi besar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="links">
+    <div class="container">
+      <h2 class="section-head">Sumber</h2>
+      <ul class="links">
+        <li><a href="https://en.wikipedia.org/wiki/Jamal_Musiala" target="_blank">Wikipedia: Jamal Musiala</a></li>
+        <li><a href="https://www.transfermarkt.com/jamal-musiala/profil/spieler/580313" target="_blank">Transfermarkt: Jamal Musiala</a></li>
+        <li><a href="https://www.fcbayern.com/" target="_blank">Bayern Munich: Situs Resmi</a></li>
+      </ul>
+    </div>
+  </section>
+  <footer>
+    <div class="container">© <span id="year"></span> Biodata Pemain — Non-Resmi, Edukasi.</div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
